@@ -37,5 +37,5 @@ coverage/
 
 .idea/
 .vscode/
-/claude/
+.claude/
 CLAUDE.md
